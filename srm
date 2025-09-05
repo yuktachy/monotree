@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monotree Features</title>
+  <style>
+    /* Reset + base styles */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+
+    /* Navbar */
+    nav { background: white; position: sticky; top:0; padding: 1em; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee;display: flex; gap: 20.5em;  }
+    nav .logo { font-weight: bold; font-size: 1.2em; }
+    nav ul { display: flex; gap: 20.5em; list-style: none; padding: 0; margin: 0; }
+    nav ul li a { text-decoration: none; color: #333; font-weight: 500;}
+    nav .cta { background: #0077ff; color: white; padding: 0.5em 1em; border-radius: 4px; }
+
+    /* Hero section */
+    .hero { padding: 4em 1em; text-align: center; }
+    .hero h1 { font-size: 2em; margin-bottom: 0.5em; }
+    .hero p { font-size: 1.1em; color: #555; }
+
+    /* Feature categories */
+    .features-section { padding: 2em 1em; }
+    .features-section:nth-child(even) { background: #f9f9f9; }
+    .features-section h2 { font-size: 1.5em; margin-bottom: 0.5em; }
+    .features-section ul { display: flex; flex-wrap: wrap; gap: 1em; list-style: none; margin: 0; padding: 0; }
+    .features-section ul li { background: #fff; padding: 0.75em 1em; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+
+    .feature-detail { display: flex; flex-wrap: wrap; gap: 2em; margin-top: 1.5em; }
+    .feature-detail img { max-width: 100%; border-radius: 4px; flex: 1 1 300px; }
+    .feature-detail div { flex: 1 1 300px; }
+    .feature-detail h3 { margin-top: 0; }
+    .feature-detail ul { padding-left: 1.25em; }
+
+    /* Plus more section */
+    .plus-more { padding: 2em 1em; }
+    .plus-more ul { padding-left: 1.25em; }
+
+    /* Demo CTA */
+    .demo-cta { background: #0077ff; color: white; text-align: center; padding: 2em 1em; }
+    .demo-cta button { background: white; color: #0077ff; border: none; padding: 0.75em 1.5em; font-size: 1em; border-radius: 4px; cursor: pointer; }
+
+    /* Footer */
+    footer { text-align: center; padding: 1.5em 1em; background: #eee; font-size: 0.9em; color: #555; }
+    footer a { color: inherit; text-decoration: underline; }
+
+    /* Responsive */
+    @media (min-width: 600px) {
+      .feature-detail { flex-wrap: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Monotree</div>
+    <ul>
+      <li><a href="#product">product</a></li>
+      <li><a href="#whyus">why us?</a></li>
+      <li><a href="#cases">cases</a></li>
+      <li><a href="#aboutus">about us</a></li>
+      <li><a href="#blog">blog</a></li>
+    </ul>
+    <div class="cta">Book a demo</div>
+    <div class="cta">English</div>
+    </nav>
+     
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Where people and culture meet daily operations</h1>
+    <p>All our features are designed to be user-friendly, fast, and effective. Clean and functional tech in the hands of everyone.</p>
+    <img src="https://snipboard.io/VTqr95.jpg" alt="Chats preview">
+  </section>
+
+  <!-- Communication & Social -->
+  
+  <section class="features-section" id="product" >
+    <h2>Communication &amp; Social</h2>
+    <ul>
+      <li>Chats</li>
+      <li>Social walls</li>
+      <li>Events</li>
+    </ul>
+    <div class="feature-detail">
+      <div>
+        <h3>Chats.Connect everyone.</h3>
+        <p>With both private and group chatseveryone can reach eachother in quick and effective way.</p>
+        <ul>
+          <li>Fully encrypted for maximum safety</li>
+          <li>One-click shift chats with people working that day</li>
+          <li>Push notifications on messages, replies and reactions</li>
+          <img src="https://snipboard.io/m0V54l.jpg" alt="Chats preview">
+        </ul>
+      </div>
+      <div class="feature-detail">
+      <div>
+        <h3>Social walls.Create a vibrant comunity.</h3>
+        <p>A plce for everyone to share information, images, videos and polls — every department has their own.</p>
+        <ul>
+          <li>Pin important post</li>
+          <li>Mute specific walls for full control</li>
+          <li>@mentions users for targeted communications</li>
+        </ul>
+        <img src="https://snipboard.io/n5uHWR.jpg" alt="Chats preview">
+      </div>
+      <div class="feature-detail">
+      <div>
+        <h3>Events.Get together.</h3>
+        <p>Have HQ or managers create event targeted just to the right people.</p>
+        <ul>
+          <li>See who is attending and who is not</li>
+          <li>Comments and mentions on all events</li>
+          <li>events are shown in the calendar</li>
+        </ul>
+        <img src="https://snipboard.io/haW7tI.jpg" alt="Chats preview">
+      </div>
+      <!-- Information & Training -->
+    <h2>Information &amp; Training</h2>
+    <ul>
+      <li>Onboarding</li>
+      <li>Courses</li>
+      <li>Handbooks</li>
+      <li>News</li>
+    </ul>
+    <div class="feature-detail">
+      <div>
+        <h3>Onboarding.Automated.</h3>
+        <p>Set up once and our powerful system will automatically generate onboarding flows that perfectly match each employee's specific role.</p>
+        <ul>
+          <li>Set onboarding deadlines</li>
+          <li>Tailor onboarding for each role or departments</li>
+          <li>HQ and managers have full overview of everyone's status and progress</li>
+          <img src="https://snipboard.io/RrhXDN.jpg" alt="Chats preview">
+        </ul>
+      </div>
+      <div class="feature-detail">
+      <h3>Courses.AI driven.</h3>
+      <p>Ensures employees are up to date and well trained on important company matters. </p>
+      <ul>
+        <li>Media rich courses - use images, videos and quizzes</li>
+        <li>Re-use handbooks to create courses faster</li>
+        <li>One-click AI quiz generation</li>
+      </ul>
+      <img src="https://snipboard.io/lhNXCx.jpg">
+    </div>
+    <div>
+      <div class="feature-detail">
+        <h3>Handbooks.All information in one place.</h3>
+        <p> Ensure all information is readily accessible and easily searchable for everone.</p>
+        <ul>
+          <li> Give employees instant access to product info, guides and company policies. </li>
+          <li>Reuse and link to handbook from everywhere in the app</li>
+          <li>HQ has access to detailed stats on most searched and used handbook </li>
+        </ul>
+        <img src="https://snipboard.io/fiVyhF.jpg">
+    </div>
+    <div class="feature-detail">
+      <h3>News.Targeted.</h3>
+      <p>create announcements with videos, images and text that reach everyone or specific group of people.</p>
+      <ul>
+        <li>Pin important announcements</li>
+        <li> Make sure important things are seen right away</li>
+        <li>Confirmable announcements to reach everyone with certainty</li>
+      </ul>
+      <img src="https://snipboard.io/7RpCrf.jpg">
+    </div>
+    <!--Daily operations-->
+    <h2>Daily operations</h2>
+    <ul>
+      <li>To-do lists</li>
+      <li>Forms</li>
+    </ul>
+    <div class="feature-details">
+      <h3>To-do lists.Get things done</h3>
+      <p>Organise daily operations and give managers the tools they need to run their department.</p>
+      <ul>
+        <li>Assign, comment and upload photos on tasks</li>
+        <li>Setup reccuring lists, daily, weekly or following your pattern</li>
+        <li>Kiosk users for in-store ipads or tablets</li>
+        <li>Live data and collaborative for all users</li>
+      </ul>
+      <img src="https://snipboard.io/ehdaIT.jpg">
+      <div class="feature-details">
+        <h3>Forms.collect information.</h3>
+        <p>Create forms for employees and get the specific information you need - the first time.</p>
+        <ul>
+          <li>Streamline handling of HR and facility issues</li>
+          <li> Assign people, comment and set statuses on responses</li>
+          <li>A live and collaborative project management tool for responses</li>
+        </ul>
+        <img src="https://snipboard.io/zmwQji.jpg">
+      </div>
+      <!--Well-being & Retention-->
+      <h2>Well-being &amp; Retention</h2>
+      <ul>
+        <li>Satisfaction surveys</li>
+        <li>Development surveys</li>
+      </ul>
+      <div class="feature-details">
+        <h3>Satisfaction surveys.Know your employees.</h3>
+        <p>Give your employee a voice. Have reccuring satisfaction surveys that measures their wellbeing on relevent topics.</p>
+        <ul>
+          <li>Measure eNPS score</li>
+          <li>Compare between departments</li>
+          <li>Ability for users to leave anonymous feedback</li>
+        </ul>
+        <img src="https://snipboard.io/wBY9Cp.jpg">
+      </div>
+      <div class="feature-details">
+        <h3>Development surveys.Made simple.</h3>
+        <p>A tool for your manager and employees to easily handle the process of having 1-on-1 development conversations.</p>
+        <ul>
+          <li>Structured overview for managers of all their employee conversations</li>
+          <li>Ability for HQ to track status</li>
+          <li>All historic data is easily accessed for future use</li>
+        </ul>
+        <img src="https://snipboard.io/iBgt6n.jpg">
+    </div>
+  </section>
+  
+  <section class="features-section" id="whyus">
+    <h4>why us?</h4>
+    <h3>An app that employees love to use everyday</h3>
+    <p>Fast and flexible features that help all layers of your organisation.</p>
+    <img src="https://snipboard.io/AU8Zqz.jpg">
+    <h3>Why your employees will love it</h3>
+    <p>It just works out the box. We mimic the social platforms everyone knows, so your employees will be able to use everything from the very first day.</p>
+    <p>They get a voice. They can share their thoughts and opinions through surveys, whistleblower features, and forms.</p>
+    <p>They can be social. The app encourages people to connect and create personal profiles.</p>
+    <p>With all relevant info at their fingertips they will always feel confident and informed about their role.</p>
+    <img src="https://snipboard.io/hbIAqR.jpg">
+    <h3>Why your managers will find it invaluable</h3>
+    <p>They have a convenient means to communicate with employees.</p>
+    <p>Operations can be streamlined through to-do lists and forms.</p>
+    <p>Conducting employee development surveys is now effortless.</p>
+    <p>Managers can closely monitor employee training progress to stay informed about individual performance.</p>
+    <img src="https://snipboard.io/B2tiua.jpg">
+    <h3>Why human resources will use it on a daily basis</h3>
+    <p>Access to comprehensive data and dashboards provides a holistic view of departmental operations, training progress, and task completion across the organization.</p>
+    <p>Reach everyone. You can finally reach all or specific employees with just a click of your mouse.</p>
+    <p>Avoid the need to use personal social media for work-related communication and tasks.</p>
+    <img src="https://snipboard.io/sbHFZW.jpg">
+    <h3>Why operations can't live without it</h3>
+    <p>Check stats of to-do lists across departments.</p>
+    <p>Control and monitor projects and requests via forms.</p>
+    <p>Easily share technical information or new guides.</p>
+    <p>Run department check-ups via surveys.</p> 
+    <img src="https://snipboard.io/NZ98nx.jpg">
+    
+    <section class="features-section" id="cases">
+<h4>cases</h4>
+<h3>Our best showcases are the success stories of our client. </h3>
+
+<section class="features-section" id="aboutus">
+  <h4>about us</h4>
+  <h3>Committed to product excellence and personal service</h3>
+  <p>our mission is to put people first.We want to make communities that are fun, fast and effective</p>
+  <img src="https://snipboard.io/it14Zx.jpg">
+  <h3>Meet our team</h3>
+  <img src="https://snipboard.io/f5juYh.jpg">
+  <h3>Our values</h3>
+  <img src="https://snipboard.io/zt0lPF.jpg">
+  <h3>Our approach</h3>
+  <img src="https://snipboard.io/96Ar5n.jpg">
+  
+  <section class="features-section" id="blog">
+  <h4>blog</h4>
+  <h3>Welcome to our blog</h3>
+  <p>Get to know us as we share insigts on our products, values and vision.</p>
+  
+  <!-- Repeat similar structure for other categories... -->
+  
+   <!-- Plus much more -->
+  <section class="plus-more">
+    <h2>Plus much more…</h2>
+    <p>We have many more great feature!</p>
+    <ul>
+      <li>Fully automatic translations of all content.</li>
+      <li>Whistleblower and anonymous reporting.</li>
+      <li>Customised activity feed and push for all users</li>
+      <li>Vacation mode and customisable notifications.</li>
+      <li>Custom surveys, push notifications, user profiles, permissions, and more.</li>
+      <li>Permisions—easily set up who can do what</li>
+      <li>Personal profiles so you can get to know who is who</li>
+      <li>Calendar entries to keep employees updated on campaigns etc.</li>
+      <li>Super flexible group structure for large enterprise</li>
+    </ul>
+  </section>
+
+  <!-- Demo CTA -->
+  <section class="demo-cta">
+    <h2>Get your app in a few days.</h2>
+    <p>Let’s get in touch! We love demonstrating our platform — contact us to book a demo.</p>
+    <button>Book a demo</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>ISAE 3000 certified by BDO Denmark © 2025 Monotree ApS.</p>
+    <p><a href="#">Privacy policy</a></p>
+  </footer>
+</body>
+</html>
